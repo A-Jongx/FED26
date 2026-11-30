@@ -22,7 +22,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Blauw
 
   #### Je focus:
-  Voor nu kies ik ervoor om te focussen op de surface plane, maar misschien zie ik dat veranderen naarmate we de lessen hebben gehad
+  Voor nu kies ik ervoor om te focussen op de surface plane, maar misschien zal dat veranderen naarmate we de lessen hebben gehad.
  
 </details>
 
@@ -44,7 +44,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   #### Screenshot(s) van de tweede pagina (small screen):
   'Nieuw' pagina
-  <img src="readme-images/nieuw_pagina.PNG" width="375px" alt="Pagina van alle nieuwe kleding">
+  <img src="readme-images/product-pagina.PNG" width="375px" alt="Pagina van alle nieuwe kleding">
  
 </details>
 
