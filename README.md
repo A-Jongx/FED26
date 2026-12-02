@@ -63,11 +63,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 
   Daarnaast heb ik een WCAG-check uitgevoerd om de toegankelijkheid van de website verder te onderzoeken. Hieronder zijn de resultaten hiervan te zien.
 
-  <img src="readme-images/wcag_check01.jpg" width="375px" alt="WCAG checklist pagina 1">
-  <img src="readme-images/wcag_check02.jpg" width="375px" alt="WCAG checklist pagina 2">
-  <img src="readme-images/wcag_check03.jpg" width="375px" alt="WCAG checklist pagina 3">
-  <img src="readme-images/wcag_check04.jpg" width="375px" alt="WCAG checklist pagina 4">
-  <img src="readme-images/wcag_check05.jpg" width="375px" alt="WCAG checklist pagina 5">
+  <img src="readme-images/wcag_check01.png" width="375px" alt="WCAG checklist pagina 1">
+  <img src="readme-images/wcag_check02.png" width="375px" alt="WCAG checklist pagina 2">
+  <img src="readme-images/wcag_check03.png" width="375px" alt="WCAG checklist pagina 3">
+  <img src="readme-images/wcag_check04.png" width="375px" alt="WCAG checklist pagina 4">
+  <img src="readme-images/wcag_check05.png" width="375px" alt="WCAG checklist pagina 5">
 
 </details>
 
@@ -78,18 +78,13 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
 <details>
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
-  ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  ### homepagina: 
+  <img src="readme-images/homepagina_breakdown.png" width="375px" alt="breakdown van de hele pagina">
 
-  ### dynamisch deel (bijv menu): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
-
-  ### wellicht nog een dynamisch deel (bijv filter): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
+  ### product pagina: 
+  <img src="readme-images/product_pagina_breakdown.png" width="375px" alt="breakdown van een dynamisch deel">
 
 </details>
-
-
 
 
 
