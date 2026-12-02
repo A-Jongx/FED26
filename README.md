@@ -64,19 +64,11 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Daarnaast heb ik een WCAG-check uitgevoerd om de toegankelijkheid van de website verder te onderzoeken. Hieronder zijn de resultaten hiervan te zien.
 
 WCAG checklist pagina 1
-  <img src="/readme-images/wcag_check01.jpg" width="375px" alt="WCAG checklist pagina 1">
-
-  WCAG checklist pagina 2
-  <img src="/readme-images/wcag_check02.jpg" width="375px" alt="WCAG checklist pagina 2">
-
-  WCAG checklist pagina 3
-  <img src="/readme-images/wcag_check03.jpg" width="375px" alt="WCAG checklist pagina 3">
-
-  WCAG checklist pagina 4
-  <img src="/readme-images/wcag_check04.jpg" width="375px" alt="WCAG checklist pagina 4">
-
-  WCAG checklist pagina 5
-  <img src="/readme-images/wcag_check05.jpg" width="375px" alt="WCAG checklist pagina 5">
+  <img src="readme-images/wcag_check01.jpg" width="375px" alt="WCAG checklist pagina 1">
+  <img src="readme-images/wcag_check02.jpg" width="375px" alt="WCAG checklist pagina 2">
+  <img src="readme-images/wcag_check03.jpg" width="375px" alt="WCAG checklist pagina 3">
+  <img src="readme-images/wcag_check04.jpg" width="375px" alt="WCAG checklist pagina 4">
+  <img src="readme-images/wcag_check05.jpg" width="375px" alt="WCAG checklist pagina 5">
 
 </details>
 
