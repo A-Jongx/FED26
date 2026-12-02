@@ -59,14 +59,23 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   Lijst met je bevindingen die in de test naar voren kwamen:
   Uit mijn onderzoek met de screenreader kwamen verschillende positieve punten naar voren over de toegankelijkheid van de website. Zo was de website goed te navigeren met behulp van skiplinks. Ook werd er uitleg gegeven over de onderdelen die op het scherm te zien waren en hoe de website werkte.
 
-  Zelf was ik nog niet helemaal vertrouwd met de verschillende sneltoetsen, maar met de kennis die ik al had, kon ik de website toch goed uitproberen en de navigatie testen.
+  Zelf was ik nog niet helemaal bekend met de verschillende sneltoetsen, maar met de kennis die ik al had, kon ik de website toch goed uitproberen en de navigatie testen.
 
   Daarnaast heb ik een WCAG-check uitgevoerd om de toegankelijkheid van de website verder te onderzoeken. Hieronder zijn de resultaten hiervan te zien.
 
+WCAG checklist pagina 1
   <img src="/readme-images/wcag_check01.jpg" width="375px" alt="WCAG checklist pagina 1">
+
+  WCAG checklist pagina 2
   <img src="/readme-images/wcag_check02.jpg" width="375px" alt="WCAG checklist pagina 2">
+
+  WCAG checklist pagina 3
   <img src="/readme-images/wcag_check03.jpg" width="375px" alt="WCAG checklist pagina 3">
+
+  WCAG checklist pagina 4
   <img src="/readme-images/wcag_check04.jpg" width="375px" alt="WCAG checklist pagina 4">
+
+  WCAG checklist pagina 5
   <img src="/readme-images/wcag_check05.jpg" width="375px" alt="WCAG checklist pagina 5">
 
 </details>
